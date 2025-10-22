@@ -147,7 +147,7 @@ useEffect(() => {
             {/* 説明文 = DecryptedText */}
             <div className="my-4" style={{ fontSize: "20px", lineHeight: 1.8 }}>
               <DecryptedText
-                text="0xEXiAは、個人開発エンジニアとして活動しています。"
+                text="個人開発エンジニアとして、アイデアを形にすることを日課のように続けています。"
                 animateOn="view"
                 revealDirection="start"
                 maxIterations={10}
@@ -156,7 +156,7 @@ useEffect(() => {
               />
               <br />
               <DecryptedText
-                text="新しい技術を用いたサービスを作るのが好きです。"
+                text="AIの社会実装に強い関心を持ち、LLMの内部構造を研究しながら、自分でもAIアプリを次々と開発しています。"
                 animateOn="view"
                 revealDirection="start"
                 maxIterations={10}
@@ -165,7 +165,7 @@ useEffect(() => {
               />
               <br />
               <DecryptedText
-                text="自分が面倒だと感じたことを解決するプロダクトを作ってきました。"
+                text="これまでに、音声AIによる商談内容の自動要約、ライフログからの日記自動生成、"
                 animateOn="view"
                 revealDirection="start"
                 maxIterations={10}
@@ -174,7 +174,34 @@ useEffect(() => {
               />
               <br />
               <DecryptedText
-                text="アイデアから動くものが作られたときに達成感を感じます。"
+                text="ぬいぐるみ型AIによる病院支援などに取り組んできました。"
+                animateOn="view"
+                revealDirection="start"
+                maxIterations={10}
+                speed={60}
+                sequential={true}
+              />
+              <br />
+              <DecryptedText
+                text="新しい技術に触れることが好きで、"
+                animateOn="view"
+                revealDirection="start"
+                maxIterations={10}
+                speed={60}
+                sequential={true}
+              />
+              <br />
+              <DecryptedText
+                text="特に「自分が面倒だと感じた瞬間」から着想を得て、その不便を解決するプロダクトを作ることが原動力です。"
+                animateOn="view"
+                revealDirection="start"
+                maxIterations={10}
+                speed={60}
+                sequential={true}
+              />
+              <br />
+              <DecryptedText
+                text="コードが動き、思いつきが現実に変わる瞬間に、何よりも大きな達成感を覚えます。"
                 animateOn="view"
                 revealDirection="start"
                 maxIterations={10}
@@ -550,11 +577,11 @@ useEffect(() => {
               Intern History
             </h2>
             <h3 className="text-lg leading-relaxed opacity-95">
-              ・日本総合研究所 先端技術ラボ 2025/08/18-2025/08/29<br />
+              ・日本総合研究所 先端技術ラボ 2025/08<br />
               <br />
-              ・NTT Data Financial Technology 2025/09/17-2025/09/23<br />
+              ・NTT Data Financial Technology 2025/09<br />
               <br />
-              ・PKSHA Technology 2025/09/24-2025/09/26<br />
+              ・PKSHA Technology 2025/09<br />
             </h3>
           </div>
         </div>
